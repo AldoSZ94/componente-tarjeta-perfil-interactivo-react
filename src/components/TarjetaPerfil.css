@@ -1,0 +1,77 @@
+.tarjeta {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+  max-width: 320px;
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  margin: 16px auto;
+  border: 1px solid #e2e8f0;
+}
+
+.tarjeta__nombre {
+  margin: 0 0 4px 0;
+  color: #1e293b;
+  font-size: 1.25rem;
+}
+
+.tarjeta__profesion {
+  margin: 0 0 12px 0;
+  color: #64748b;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.tarjeta__biografia {
+  color: #475569;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.tarjeta__habilidades {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0;
+}
+
+.tarjeta__habilidad {
+  background-color: #f1f5f9;
+  color: #334155;
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 16px;
+  font-weight: 600;
+}
+
+/* Estilos del Botón */
+.tarjeta__boton {
+  width: 100%;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tarjeta__boton:hover {
+  background-color: #1d4ed8;
+}
+
+/* Estado activo (Siguiendo) */
+.tarjeta__boton--activo {
+  background-color: #e2e8f0;
+  color: #334155;
+}
+
+.tarjeta__boton--activo:hover {
+  background-color: #cbd5e1;
+}
